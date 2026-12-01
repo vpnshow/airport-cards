@@ -25,7 +25,7 @@
 | <img src="https://i.eoht.net/logo/yuzhou_logo.webp" alt="" width="24" height="24"> [宇宙云(YuZhou)](https://eoht.net/serve/airport/yuzhou) | ¥8/月 | 60GB | ❌ | ✅ | [前往详情](https://eoht.net/serve/airport/yuzhou) |
 | <img src="https://i.eoht.net/logo/1fly_logo.webp" alt="" width="24" height="24"> [一翻云(1fly)](https://eoht.net/serve/airport/1fly) | 约¥8.17/月 | 60GB | ❌ | ✅ | [前往详情](https://eoht.net/serve/airport/1fly) |
 | <img src="https://i.eoht.net/logo/edgenova_logo.webp" alt="" width="24" height="24"> [边缘节点(EdgeNova)](https://eoht.net/serve/airport/edgenova) | 约¥8.17/月 | 45GB | ✅ | ✅ | [前往详情](https://eoht.net/serve/airport/edgenova) |
-| <img src="https://i.eoht.net/airport/spiritcat_logo.webp" alt="" width="24" height="24"> [灵猫网络(SpiritCat)](https://eoht.net/serve/airport/spiritcat) | 约¥7.08/月 | 45GB | ❌ | ✅ | [前往详情](https://eoht.net/serve/airport/spiritcat) |
+| <img src="https://i.eoht.net/airport/spiritcat_logo.webp" alt="" width="24" height="24"> [灵猫网络(SpiritCat)](https://eoht.net/serve/airport/spiritcat) | 约¥7.08/月 | 45GB | ✅ | ✅ | [前往详情](https://eoht.net/serve/airport/spiritcat) |
 | <img src="https://i.eoht.net/logo/kuaili_logo.webp" alt="" width="24" height="24"> [快狸(KuaiLi)](https://eoht.net/serve/airport/kuaili) | ¥10/月 | 30GB | ❌ | ✅ | [前往详情](https://eoht.net/serve/airport/kuaili) |
 | <img src="https://i.eoht.net/airport/twilight_logo.webp" alt="" width="24" height="24"> [暮光网络(TwiLight)](https://eoht.net/serve/airport/twilight) | 约¥9.08/月 | 70GB | ✅ | ✅ | [前往详情](https://eoht.net/serve/airport/twilight) |
 | <img src="https://i.eoht.net/airport/breeze_logo.webp" alt="" width="24" height="24"> [微风网络(Breeze)](https://eoht.net/serve/airport/breeze) | 约¥11.42/月 | 100GB | ✅ | ✅ | [前往详情](https://eoht.net/serve/airport/breeze) |
