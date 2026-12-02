@@ -50,7 +50,7 @@
 | <img src="https://i.eoht.net/logo/sslar_logo.webp" alt="" width="24" height="24"> [SSLAR](https://eoht.net/serve/airport/sslar) | 约¥13.58/月 | 100GB | ❌ | ✅ | [前往详情](https://eoht.net/serve/airport/sslar) |
 | <img src="https://i.eoht.net/airport/weitu_logo.webp" alt="" width="24" height="24"> [唯兔云(WeiTuYun)](https://eoht.net/serve/airport/weitu) | 约¥6.66/月 | 45GB | ✅ | ✅ | [前往详情](https://eoht.net/serve/airport/weitu) |
 | <img src="https://i.eoht.net/airport/quanqiuyun_logo.webp" alt="" width="24" height="24"> [全球云(QuanQiuYun)](https://eoht.net/serve/airport/quanqiuyun) | ¥8.25/月 | 59GB | ✅ | ✅ | [前往详情](https://eoht.net/serve/airport/quanqiuyun) |
-| <img src="https://i.eoht.net/logo/echo_logo.webp" alt="" width="24" height="24"> [Echo](https://eoht.net/serve/airport/echo) | ¥8/月 | 80GB | ❌ | ✅ | [前往详情](https://eoht.net/serve/airport/echo) |
+| <img src="https://i.eoht.net/logo/echo_logo.webp" alt="" width="24" height="24"> [Echo](https://eoht.net/serve/airport/echo) | 约¥13.58/月 | 80GB | ❌ | ✅ | [前往详情](https://eoht.net/serve/airport/echo) |
 | <img src="https://i.eoht.net/logo/kexin_logo.webp" alt="" width="24" height="24"> [可信云(KeXin)](https://eoht.net/serve/airport/kexin) | ¥8/月 | 60GB | ❌ | ✅ | [前往详情](https://eoht.net/serve/airport/kexin) |
 | <img src="https://i.eoht.net/airport/liyun_logo.webp" alt="" width="24" height="24"> [鲤云(LiYun)](https://eoht.net/serve/airport/liyun) | ¥7/月 | 64GB | ✅ | ✅ | [前往详情](https://eoht.net/serve/airport/liyun) |
 | <img src="https://i.eoht.net/airport/jinyun_logo.webp" alt="" width="24" height="24"> [锦云(JinYun)](https://eoht.net/serve/airport/jinyun) | ¥6/月 | 64GB | ✅ | ✅ | [前往详情](https://eoht.net/serve/airport/jinyun) |
